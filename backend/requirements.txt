@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pdfplumber
+pytesseract
+camelot-py[cv]
+PyMuPDF
+Pillow
+python-multipart
